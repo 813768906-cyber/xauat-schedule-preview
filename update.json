@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "1.10.7-test",
-  "apkUrl": "https://generous-cardinal-d7dmbg7f51271f-1519747891.tcloudbaseapp.com/downloads/jianxu-1.10.7-test.apk",
-  "sha256": "ef67aa46f3545de0ba2e08014fc53ccf44074f20c636b61092063a05118e0a0c",
-  "size": 1117521,
-  "notes": "新增腾讯 CloudBase 国内镜像：软件内网页版入口、更新检查与 APK 下载优先使用国内地址；保留 GitHub 与建序官网备用通道。",
-  "publishedAt": "2026-10-29T05:09:00Z",
+  "versionCode": 67,
+  "versionName": "1.11.37",
+  "apkUrl": "https://github.com/813768906-cyber/xauat-schedule-preview/releases/download/v1.11.37/jianxu-1.11.37.apk",
+  "sha256": "44f83f6e2b2841f0386032305fb8fcbf81c8832f77c26c6c19f4d2c8645e62a2",
+  "size": 57518439,
+  "notes": "校园猫咪上线：日记、信息库、Q 版分布图与目击登记。修复直通车连接与暂无班次提示，统一日期和选项面板。",
+  "publishedAt": "2026-12-11T16:13:26Z",
   "required": false
 }
