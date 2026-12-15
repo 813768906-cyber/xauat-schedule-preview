@@ -1,10 +1,10 @@
 {
-  "versionCode": 67,
-  "versionName": "1.11.37",
-  "apkUrl": "https://github.com/813768906-cyber/xauat-schedule-preview/releases/download/v1.11.37/jianxu-1.11.37.apk",
-  "sha256": "44f83f6e2b2841f0386032305fb8fcbf81c8832f77c26c6c19f4d2c8645e62a2",
-  "size": 57518439,
-  "notes": "校园猫咪上线：日记、信息库、Q 版分布图与目击登记。修复直通车连接与暂无班次提示，统一日期和选项面板。",
-  "publishedAt": "2026-12-11T16:13:26Z",
+  "versionCode": 78,
+  "versionName": "1.18.3",
+  "apkUrl": "https://github.com/813768906-cyber/xauat-schedule-preview/releases/download/v1.18.3/jianxu-1.18.3.apk",
+  "sha256": "c65a5d66c58e5cd0d5e6ea0a5ef351c279e681ac68b74b02199b568f5f180b64",
+  "size": 48517698,
+  "notes": "校园回声新增早、午、晚餐随机选餐，支持按餐厅和菜品分类筛选。补充南山、紫阁食堂窗口与位置线索，疑似停售、搬迁和待核条目不参与随机。",
+  "publishedAt": "2026-12-15T15:44:08Z",
   "required": false
 }
