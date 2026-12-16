@@ -1,10 +1,10 @@
 {
-  "versionCode": 78,
-  "versionName": "1.18.3",
-  "apkUrl": "https://jianxu-download.xauat-campus-echo.workers.dev/downloads/jianxu-1.18.3.apk",
-  "sha256": "c65a5d66c58e5cd0d5e6ea0a5ef351c279e681ac68b74b02199b568f5f180b64",
-  "size": 48517698,
-  "notes": "校园回声新增早、午、晚餐随机选餐，支持按餐厅和菜品分类筛选。补充南山、紫阁食堂窗口与位置线索，疑似停售、搬迁和待核条目不参与随机。",
-  "publishedAt": "2026-12-15T15:44:08Z",
+  "versionCode": 79,
+  "versionName": "1.18.4",
+  "apkUrl": "https://jianxu-download.xauat-campus-echo.workers.dev/downloads/jianxu-1.18.4.apk",
+  "sha256": "680e9a46001ace288a981e95f29cfe960b667a9dbec6e5fcf892af8acf46c06b",
+  "size": 48517914,
+  "notes": "修复更新失败后无法再次检查的问题，支持中断续传、备用下载源和安装包校验。",
+  "publishedAt": "2026-12-16T12:12:02.977Z",
   "required": false
 }
