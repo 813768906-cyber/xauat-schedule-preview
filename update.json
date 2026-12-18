@@ -1,10 +1,10 @@
 {
-  "versionCode": 79,
-  "versionName": "1.18.4",
-  "apkUrl": "https://jianxu-download.xauat-campus-echo.workers.dev/downloads/jianxu-1.18.4.apk",
-  "sha256": "680e9a46001ace288a981e95f29cfe960b667a9dbec6e5fcf892af8acf46c06b",
-  "size": 48517914,
-  "notes": "修复更新失败后无法再次检查的问题，支持中断续传、备用下载源和安装包校验。",
-  "publishedAt": "2026-12-16T12:12:02.977Z",
+  "versionCode": 80,
+  "versionName": "1.18.5",
+  "apkUrl": "https://jianxu-download.xauat-campus-echo.workers.dev/downloads/jianxu-1.18.5.apk",
+  "sha256": "2794097546ac099151dbe1bae9009e9a1394a7278a8d24dda8289cf1818e1542",
+  "size": 30719374,
+  "notes": "优化更新兼容性，安装包缩小约37%，支持继续下载和浏览器备用下载。",
+  "publishedAt": "2026-12-18T13:23:32.812Z",
   "required": false
 }
